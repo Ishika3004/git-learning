@@ -22,3 +22,6 @@ console.log(bal);
 console.log("honey buney");
 console.log("horid henry");
 console.log("off campus");
+
+// bug second commit
+console.log("hello everyone hoe are you all");

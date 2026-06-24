@@ -1,5 +1,4 @@
 const name="ishika";
-// age changes made by the pay branch
 const age=897;
 const bal=9098765;
 
@@ -35,8 +34,7 @@ function showage(){
 }
 showage();
 
-// pay second coomit
-function showname(val){
+function showname(){
     console.log("name");
 }
-showname(10);
+showname();

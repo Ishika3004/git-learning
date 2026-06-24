@@ -6,7 +6,7 @@ const bal=9098765;
 //     console.log("hello");
 // }
 
-
+// feature branch
 // feature first commit
 console.log("hello");
 function updatebalance(){
@@ -16,3 +16,9 @@ updatebalance();
 
 // feature second commit
 console.log(bal);
+
+// BUG BRANCH
+// bug first commit
+console.log("honey buney");
+console.log("horid henry");
+console.log("off campus");

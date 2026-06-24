@@ -26,3 +26,8 @@ console.log("off campus");
 // bug second commit
 console.log("hello everyone hoe are you all");
 console.log("i am your saviour");
+
+function showage(){
+    console.log("age");
+}
+showage();

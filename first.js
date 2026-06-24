@@ -1,5 +1,6 @@
 const name="ishika";
-const age=56;
+// age changes made by the pay branch
+const age=897;
 const bal=9098765;
 
 // while(true){
@@ -27,7 +28,15 @@ console.log("off campus");
 console.log("hello everyone hoe are you all");
 console.log("i am your saviour");
 
+
+// pay branch
 function showage(){
     console.log("age");
 }
 showage();
+
+// pay second coomit
+function showname(val){
+    console.log("name");
+}
+showname(10);

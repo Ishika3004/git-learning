@@ -1,5 +1,5 @@
 const name="ishika";
-const age=56;
+const age=897;
 const bal=9098765;
 
 // while(true){

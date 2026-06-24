@@ -6,8 +6,13 @@ const bal=9098765;
 //     console.log("hello");
 // }
 
+
+// feature first commit
 console.log("hello");
 function updatebalance(){
     bal+=20;
 }
 updatebalance();
+
+// feature second commit
+console.log(bal);

@@ -38,3 +38,6 @@ function showname(){
     console.log("name");
 }
 showname();
+
+// branch is buf fix
+console.log("bug is fixed");
